@@ -1,0 +1,1 @@
+Her er Patrick's Noter.
