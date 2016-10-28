@@ -1,1 +1,2 @@
-Welcome to the Eksamen wiki!
+Ude til højre kan man vælge hvilken "Wiki" man ønsker at kigge i.
+
