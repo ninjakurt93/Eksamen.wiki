@@ -1,5 +1,7 @@
 **Portfolio for programmører**
 
+retter
+
 _- I takt med at GitHub er blevet en mere og mere populær platform, er sitet også blevet en magtfaktor inden for rekruttering af programmører.​_
 
 _- Selv om der formentlig går en rum tid, før CV'et forsvinder helt, melder flere Silicon Valley-virksomheder direkte ud, at de ikke ansætter programmører, der ikke har en aktiv GitHub-profil.​_
